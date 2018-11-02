@@ -7,3 +7,4 @@ An exam consists of a group of questions (multiple choice, open questions, etc..
 
 This is the link for the API:
 https://tacolento-project.herokuapp.com/
+https://tacolentoproject.docs.apiary.io/#
