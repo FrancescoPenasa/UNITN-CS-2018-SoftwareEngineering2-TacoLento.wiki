@@ -1,4 +1,4 @@
-[Francesco Penasa] (https://github.com/FrancescoPenasa)
-[Andrea Zerbini] (https://github.com/zerbiniandrea)
-[Gabriele Berrera] (https://github.com/gabrieleberrera)
-[Daniele Scalice] (https://github.com/daniscal)
+- [Gabriele Berrera] (https://github.com/gabrieleberrera)
+- [Francesco Penasa] (https://github.com/FrancescoPenasa)
+- [Daniele Scalice] (https://github.com/daniscal)
+- [Andrea Zerbini] (https://github.com/zerbiniandrea)
