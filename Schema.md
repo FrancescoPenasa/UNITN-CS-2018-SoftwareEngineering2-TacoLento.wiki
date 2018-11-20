@@ -1,1 +1,1 @@
-![](TacoLento_project/schema.jpg)
+![](https://raw.githubusercontent.com/FrancescoPenasa/TacoLento_project/master/schema.jpg)
